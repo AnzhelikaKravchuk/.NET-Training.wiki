@@ -14,3 +14,5 @@
 - [Git в других окружениях - Git в Visual Studio](http://git-scm.com/book/ru/v2/Git-%D0%B2-%D0%B4%D1%80%D1%83%D0%B3%D0%B8%D1%85-%D0%BE%D0%BA%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D1%85-Git-%D0%B2-Visual-Studio)
 
 ### Задачи
+1. Cоздать многофайловую сборку
+2. Назначить сборке строе имя и поместить в GAC
