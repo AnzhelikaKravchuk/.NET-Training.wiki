@@ -1,4 +1,4 @@
 ### Добро пожаловать в репозиторий материалов тренинга Programming ASP.NET MVC!
-- [Литература и полезные ссылки](https://github.com/AnzhelikaKravchuk/.NET-Training/wiki/%D0%9B%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D0%B8-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8B%D0%B5-%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B8)
+- [Литература и полезные ссылки](https://github.com/AnzhelikaKravchuk/.NET-Training/wiki/Literature-and-other-useful-links)
 - Примерное содержание курса
     - [Введение в .NET Framework](https://github.com/AnzhelikaKravchuk/.NET-Training/wiki/Introducing-C%23-and-the-.NET-Framework)
