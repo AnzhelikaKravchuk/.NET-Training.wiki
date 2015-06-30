@@ -1,2 +1,2 @@
-Добро пожаловать в репозиторий материалов тренинга Programming ASP.NET MVC!
-1. Введение в .NET Framework 4. Знакомство с платформой .NET Framework. Сборки в .NET, локальные и глобальные сборки, GAC. ILDASM, .NET Reflector. Основные программные конструкции C#. Массивы, строки, регулярные выражения.https://ru.wikipedia.org/wiki/.NET_Framework
+### Добро пожаловать в репозиторий материалов тренинга Programming ASP.NET MVC!
+1. Введение в [.NET Framework 4] (https://ru.wikipedia.org/wiki/.NET_Framework). [Сборки](https://msdn.microsoft.com/ru-ru/library/k3677y81(v=vs.110).aspx) в .NET, локальные и глобальные сборки, [GAC](https://msdn.microsoft.com/ru-ru/library/yf1d93sz(v=vs.110).aspx). [ILDASM](https://msdn.microsoft.com/ru-ru/library/f7dy01k1(v=vs.110).aspx), [.NET Reflector](http://www.red-gate.com/products/dotnet-development/reflector/). Основные программные конструкции C#. Массивы, строки, регулярные выражения.
