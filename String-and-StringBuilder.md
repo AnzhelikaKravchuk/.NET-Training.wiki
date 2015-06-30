@@ -1,4 +1,4 @@
-### Материалы для самообразования
+### Материалы
 
 - Joseph Albahari, Ben Albahari. C# 5.0 in a Nutshell: The Definitive Reference. **Chapter 6: Framework Fundamentals**, **String and Text Handling**, **Formatting and Parsing**, **Standard Format Strings and Parsing Flags**
 - [String - класс](https://msdn.microsoft.com/ru-ru/system.string)
