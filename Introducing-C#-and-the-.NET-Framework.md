@@ -1,4 +1,4 @@
-### Материалы для самообразования
+### Материалы
 
 - Введение в [.NET Framework 4] (https://ru.wikipedia.org/wiki/.NET_Framework). 
 - [Сборки](https://msdn.microsoft.com/ru-ru/library/k3677y81(v=vs.110).aspx) в .NET, локальные и глобальные сборки
