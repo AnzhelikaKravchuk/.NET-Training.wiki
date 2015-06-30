@@ -5,7 +5,7 @@
 - [StringBuilder - класс](https://msdn.microsoft.com/ru-ru/library/system.text.stringbuilder(v=vs.110).aspx)
 - [Строки в C# и .NET](http://habrahabr.ru/post/165597/)
 - [Эффективная конкатенация строк в .NET](http://habrahabr.ru/post/166701/)
-- http://stackoverflow.com/questions/585860/string-join-vs-stringbuilder-which-is-faster
+- [String.Join vs. StringBuilder: which is faster?](http://stackoverflow.com/questions/585860/string-join-vs-stringbuilder-which-is-faster)
 - [StringBuilder vs StringBuffer vs String.concat - done right](http://kaioa.com/node/59)
 - [A Regular Expression Editor and Tester **Expresso**](http://www.ultrapico.com/Index.htm)
 
