@@ -7,6 +7,16 @@
 5. Sasha Goldshtein. [Pro .NET Performance: Optimize Your C# Applications](http://www.apress.com/9781430244585)
 6. Jeffrey Palermo / Джеффри Палермо. [ASP.NET MVC 4 in Action](http://www.amazon.com/ASP-NET-MVC-Action-Jeffrey-Palermo/dp/1617290416)
 7. Adam Freeman / Адам Фриман. [Pro ASP.NET MVC 5](http://www.apress.com/9781430265290)
+8. http://csharpindepth.com/
+9. http://habrahabr.ru/
+10. http://rsdn.ru/
+11. http://stackoverflow.com/ 
+12. http://blogs.msdn.com/b/ruericlippert/
+13. https://msdn.microsoft.com/ 
+14. http://www.entityframeworktutorial.net/ 
+15. http://www.asp.net/mvc/ 
+16. http://smarly.net/ 
+17. http://metanit.com/
 
 ### Примерное содержание курса
 1. Введение в [.NET Framework 4] (https://ru.wikipedia.org/wiki/.NET_Framework). [Сборки](https://msdn.microsoft.com/ru-ru/library/k3677y81(v=vs.110).aspx) в .NET, локальные и глобальные сборки, [GAC](https://msdn.microsoft.com/ru-ru/library/yf1d93sz(v=vs.110).aspx). [ILDASM](https://msdn.microsoft.com/ru-ru/library/f7dy01k1(v=vs.110).aspx), [.NET Reflector](http://www.red-gate.com/products/dotnet-development/reflector/).
