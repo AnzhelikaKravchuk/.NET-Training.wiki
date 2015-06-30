@@ -4,8 +4,8 @@
 - https://msdn.microsoft.com/ru-ru/system.string
 - https://msdn.microsoft.com/ru-ru/library/system.text.stringbuilder(v=vs.110).aspx
 - http://habrahabr.ru/post/165597/
-- http://habrahabr.ru/post/165597/
 - http://stackoverflow.com/questions/585860/string-join-vs-stringbuilder-which-is-faster
+- http://kaioa.com/node/59
 
 ### Задачи
 1. Дан массив строк. Упорядочить строки
