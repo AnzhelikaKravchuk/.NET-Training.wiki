@@ -1,1 +1,2 @@
-Welcome to the .NET-Training wiki!
+Добро пожаловать в репозиторий материалов тренинга Programming ASP.NET MVC!
+1. Введение в .NET Framework 4. Знакомство с платформой .NET Framework. Сборки в .NET, локальные и глобальные сборки, GAC. ILDASM, .NET Reflector. Основные программные конструкции C#. Массивы, строки, регулярные выражения.https://ru.wikipedia.org/wiki/.NET_Framework
