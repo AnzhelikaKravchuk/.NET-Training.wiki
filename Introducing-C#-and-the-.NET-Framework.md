@@ -5,5 +5,7 @@
 - [GAC](https://msdn.microsoft.com/ru-ru/library/yf1d93sz(v=vs.110).aspx)
 - [ILDASM](https://msdn.microsoft.com/ru-ru/library/f7dy01k1(v=vs.110).aspx)
 - [.NET Reflector](http://www.red-gate.com/products/dotnet-development/reflector/)
+- [ILSpy .NET Decompiler](http://ilspy.net/)
+- [dotPeek .NET Decompiler](https://www.jetbrains.com/decompiler/)
 
 ### Задачи
