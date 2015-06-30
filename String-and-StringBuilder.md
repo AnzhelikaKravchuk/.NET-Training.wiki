@@ -6,6 +6,7 @@
 - http://habrahabr.ru/post/165597/
 - http://stackoverflow.com/questions/585860/string-join-vs-stringbuilder-which-is-faster
 - http://kaioa.com/node/59
+- [A Regular Expression Editor and Tester **Expresso**](http://www.ultrapico.com/Index.htm)
 
 ### Задачи
 1. Дан массив строк. Упорядочить строки
