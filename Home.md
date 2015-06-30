@@ -1,8 +1,9 @@
 ## Добро пожаловать в репозиторий материалов тренинга Programming ASP.NET MVC!
 ### Литература
-1. Jon Skeet / Джон Скит [C# in Depth Third Edition / C# для профессионалов. Тонкости программирования. Третье издание. 2014](http://www.amazon.co.uk/C-Depth-Jon-Skeet/dp/161729134X)
-2. Jeffrey Richter / Джеффри Рихтер. [CLR via C#. Программирование на платформе Microsoft .NET Framework 4.5 на языке C#](http://oz.by/books/more1028671.html)
-
+1. Joseph Albahari/Джозеф Албахари, Ben Albahari/Бен Албахари. [C# 5.0 in a Nutshell: The Definitive Reference](http://www.williamspublishing.com/Books/978-5-8459-1819-2.html)
+2. Jon Skeet/Джон Скит. [C# in Depth Third Edition](http://www.amazon.co.uk/C-Depth-Jon-Skeet/dp/161729134X)
+3. Jeffrey Richter / Джеффри Рихтер. [CLR via C#. Программирование на платформе Microsoft .NET Framework 4.5 на языке C#](http://oz.by/books/more1028671.html)
+4. 
 ### Примерное содержание курса
 1. Введение в [.NET Framework 4] (https://ru.wikipedia.org/wiki/.NET_Framework). [Сборки](https://msdn.microsoft.com/ru-ru/library/k3677y81(v=vs.110).aspx) в .NET, локальные и глобальные сборки, [GAC](https://msdn.microsoft.com/ru-ru/library/yf1d93sz(v=vs.110).aspx). [ILDASM](https://msdn.microsoft.com/ru-ru/library/f7dy01k1(v=vs.110).aspx), [.NET Reflector](http://www.red-gate.com/products/dotnet-development/reflector/).
 2. Основные программные конструкции C#.
