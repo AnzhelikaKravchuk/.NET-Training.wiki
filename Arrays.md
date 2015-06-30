@@ -1,4 +1,4 @@
-### Материалы для самообразования
+### Материалы
 
 - Joseph Albahari, Ben Albahari. C# 5.0 in a Nutshell: The Definitive Reference. **Chapter 7: Collections**, **The Array Class** 
 - [Arrays](https://msdn.microsoft.com/en-us/library/aa287879(v=vs.71).aspx)
