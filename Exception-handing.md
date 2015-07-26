@@ -1,2 +1,2 @@
 ###Материалы
-* [Tutorial](https://github.com/NLog/NLog/wiki/Tutorial)
+* [NLog Tutorial](https://github.com/NLog/NLog/wiki/Tutorial)
