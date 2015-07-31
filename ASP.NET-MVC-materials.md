@@ -1,8 +1,8 @@
 ###Entity Framework
-- [Entity Framework Tutorials (video)](https://drive.google.com/drive/folders/0B7WmjuqYed3AclA4UDF3ZENROG8)
-- [Руководство по Entity Framework](http://metanit.com/sharp/entityframework/index.php)
-- [Entity Framework Tutorials](http://www.entityframeworktutorial.net/)
 - [Приступая к работе с платформой Entity Framework (EF)](https://msdn.microsoft.com/ru-ru/data/ee712907)
+- [Entity Framework Tutorials (video)](https://drive.google.com/drive/folders/0B7WmjuqYed3AclA4UDF3ZENROG8)
+- [Entity Framework Tutorials](http://www.entityframeworktutorial.net/)
+- [Руководство по Entity Framework](http://metanit.com/sharp/entityframework/index.php)
 
 ###ASP.NET MVC
 - [ASP.NET MVC Fundamentals Tutorials(video)](https://drive.google.com/drive/folders/0B7WmjuqYed3AaXV6anJPcW15NFU)
