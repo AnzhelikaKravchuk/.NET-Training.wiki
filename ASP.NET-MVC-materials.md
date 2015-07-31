@@ -1,8 +1,9 @@
-# Entity Framework
+## Entity Framework
 - [Entity Framework Tutorials (video)](https://drive.google.com/drive/folders/0B7WmjuqYed3AclA4UDF3ZENROG8)
 - [Руководство по Entity Framework](http://metanit.com/sharp/entityframework/index.php)
 - [Entity Framework Tutorials](http://www.entityframeworktutorial.net/)
-# ASP.NET MVC Fundamentals
+
+## ASP.NET MVC Fundamentals
 - [ASP.NET MVC Fundamentals Tutorials(video)](https://drive.google.com/drive/folders/0B7WmjuqYed3AaXV6anJPcW15NFU)
 - [Руководства и статьи по тематике ASP.NET](http://metanit.com/sharp/mvc.php)
 - [ASP.NET MVC 4 в действии. Джеффри Палермо](http://smarly.net/asp-net-mvc-4-in-action)
