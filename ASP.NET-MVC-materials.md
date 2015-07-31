@@ -1,2 +1,3 @@
 - [Руководство по Entity Framework](http://metanit.com/sharp/entityframework/index.php)
 - [Entity Framework Tutorials](http://www.entityframeworktutorial.net/)
+- [Руководства и статьи по тематике ASP.NET](http://metanit.com/sharp/mvc.php)
