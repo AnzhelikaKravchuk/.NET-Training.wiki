@@ -1,0 +1,1 @@
+- [Руководство по Entity Framework](http://metanit.com/sharp/entityframework/index.php)
