@@ -1,3 +1,6 @@
 - [Руководство по Entity Framework](http://metanit.com/sharp/entityframework/index.php)
 - [Entity Framework Tutorials](http://www.entityframeworktutorial.net/)
 - [Руководства и статьи по тематике ASP.NET](http://metanit.com/sharp/mvc.php)
+- [ASP.NET MVC 4 в действии. Джеффри Палермо](http://smarly.net/asp-net-mvc-4-in-action)
+- [ASP.NET MVC 4. Адам Фриман](http://smarly.net/pro-asp-net-mvc-4)
+- [Внедрение зависимостей в .NET. Марк Симан](http://smarly.net/dependency-injection-in-net)
