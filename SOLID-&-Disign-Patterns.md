@@ -6,3 +6,4 @@
 - [Аксиома управления зависимостями](http://sergeyteplyakov.blogspot.com/2013/02/blog-post.html)
 - [Критический взгляд на принцип инверсии зависимостей](http://sergeyteplyakov.blogspot.com/2013/04/blog-post.html)
 - [Паттерн Стратегия](http://sergeyteplyakov.blogspot.com/2014/02/singleton-pattern.html)
+- [Невероятные приключения в коде. Реализация шаблона «виртуальный метод». Часть 1](http://blogs.msdn.com/b/ruericlippert/archive/2011/04/05/implementing-the-virtual-method-pattern-in-c-part-one.aspx)
