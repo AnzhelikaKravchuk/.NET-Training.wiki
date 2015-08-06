@@ -1,2 +1,3 @@
 - [Автоматическое управление памятью в .NET](https://rsdn.ru/article/dotnet/GCnet.xml)
 - [GC в .NET](http://rsdn.ru/article/dotnet/GC.xml)
+- [Dispose pattern](http://habrahabr.ru/post/129283/)
