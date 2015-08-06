@@ -1,1 +1,2 @@
 - [Хеширование. RSDN](http://rsdn.ru/article/alg/bintree/hash.xml)
+- [Коллекции в .NET Framework Class Library](http://rsdn.ru/article/dotnet/collections.xml#EPXAG)
