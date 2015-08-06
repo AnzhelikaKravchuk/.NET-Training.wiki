@@ -7,6 +7,8 @@
 - [Эффективная конкатенация строк в .NET](http://habrahabr.ru/post/166701/)
 - [String.Join vs. StringBuilder: which is faster?](http://stackoverflow.com/questions/585860/string-join-vs-stringbuilder-which-is-faster)
 - [StringBuilder vs StringBuffer vs String.concat - done right](http://kaioa.com/node/59)
+- [StringBuilder прошлое и настоящее](http://habrahabr.ru/post/172689/)
+- [Кэширование объектов StringBuilder](http://sergeyteplyakov.blogspot.com/2015/04/cache-for-stringbuilder-objects.html)
 - [A Regular Expression Editor and Tester **Expresso**](http://www.ultrapico.com/Index.htm)
 
 ### Задачи
