@@ -4,3 +4,4 @@
 - [Бинарные деревья](https://rsdn.ru/article/alg/bintree.xml)
 - [Под капотом у Dictionary и ConcurrentDictionary](http://habrahabr.ru/post/198104/)
 - [The .NET Dictionary](https://www.simple-talk.com/blogs/2011/09/16/the-net-dictionary/)
+- [Обход бинарного дерева с помощью итератора. Под вопросом](http://mike.eshva.ru/dev/obhod-binarnogo-dereva-s-pomoschyu-iteratora)
