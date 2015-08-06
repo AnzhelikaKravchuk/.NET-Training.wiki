@@ -2,3 +2,4 @@
 - [введение в unit-тестирование](https://www.techdays.ru/videos/3597.html)
 - [unit-testing framework в составе visual studio](https://www.techdays.ru/videos/3605.html)
 - [инструментарий для unit-тестирования](https://www.techdays.ru/videos/3599.html)
+- [введение в юнит тестирование](https://www.techdays.ru/videos/2746.html)
