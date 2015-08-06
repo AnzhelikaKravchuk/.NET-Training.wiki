@@ -1,2 +1,2 @@
--[Автоматическое управление памятью в .NET]()
-- [GC в .NET]()
+- [Автоматическое управление памятью в .NET](https://rsdn.ru/article/dotnet/GCnet.xml)
+- [GC в .NET](http://rsdn.ru/article/dotnet/GC.xml)
