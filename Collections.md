@@ -1,0 +1,1 @@
+- [Хеширование](http://rsdn.ru/article/alg/bintree/hash.xml)
