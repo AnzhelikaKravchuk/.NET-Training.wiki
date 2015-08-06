@@ -12,6 +12,8 @@
 - [Use Visual Studio with Git](https://msdn.microsoft.com/en-us/library/hh850437.aspx)
 - [Работа с Git в Visual Studio 2012](http://habrahabr.ru/company/microsoft/blog/175261/)
 - [Git в других окружениях - Git в Visual Studio](http://git-scm.com/book/ru/v2/Git-%D0%B2-%D0%B4%D1%80%D1%83%D0%B3%D0%B8%D1%85-%D0%BE%D0%BA%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D1%85-Git-%D0%B2-Visual-Studio)
+- [Немного о сборках](https://rsdn.ru/article/dotnet/assembly2.xml)
+- [CLR. Common Language Runtime](https://rsdn.ru/article/dotnet/clr.xml)
 
 ### Задачи
 1. Cоздать многофайловую сборку
