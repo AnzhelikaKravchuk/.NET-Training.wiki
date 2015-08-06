@@ -1,2 +1,4 @@
 - [Модульное тестирование: 2+2 = 4?](http://rsdn.ru/article/testing/UnitTesting.xml)
-- [Unit Testing](https://www.techdays.ru/Search?search=unit+testing)
+- [введение в unit-тестирование](https://www.techdays.ru/videos/3597.html)
+- [unit-testing framework в составе visual studio](https://www.techdays.ru/videos/3605.html)
+- [инструментарий для unit-тестирования](https://www.techdays.ru/videos/3599.html)
