@@ -5,6 +5,7 @@
 - [Programming Stuff. Dispose Pattern](http://sergeyteplyakov.blogspot.com.by/2011/09/dispose-pattern.html)
 - [Back to basic: Series on dynamic memory management](http://blogs.msdn.com/b/abhinaba/archive/2009/01/25/back-to-basic-series-on-dynamic-memory-management.aspx)
 - [Programming Stuff. Инициализаторы объектов в блоке using](http://sergeyteplyakov.blogspot.com.by/2012/05/using.html)
+- [Programming Stuff. Источники о сборке мусора в .NET](http://sergeyteplyakov.blogspot.com.by/2012/10/net.html)
 - [Maoni’s Weblog – CLR Garbage Collector.](http://blogs.msdn.com/b/maoni/)
 - [All Your Base Are Belong To Us. Sasha Goldstein Blog](http://blogs.microsoft.co.il/sasha/)
 Видео
