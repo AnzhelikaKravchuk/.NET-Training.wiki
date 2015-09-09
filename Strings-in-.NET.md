@@ -1,0 +1,1 @@
+- [Строки (Руководство по программированию на C#)](https://msdn.microsoft.com/ru-ru/library/ms228362.aspx)
