@@ -3,6 +3,7 @@
 - Joseph Albahari, Ben Albahari. C# 5.0 in a Nutshell: The Definitive Reference. **Chapter 7: Collections**, **The Array Class** 
 - [Arrays](https://msdn.microsoft.com/en-us/library/aa287879(v=vs.71).aspx)
 - [Arrays Tutorial](https://msdn.microsoft.com/en-us/library/aa288453(v=vs.71).aspx)
+- [Коллекции в .NET Framework Class Library. Массивы](http://rsdn.ru/article/dotnet/collections.xml#E2GAC)
 
 ### Задачи
 1. Дан непрямоугольный целочисленный массив (jagged array). Упорядочить строки матрицы 
