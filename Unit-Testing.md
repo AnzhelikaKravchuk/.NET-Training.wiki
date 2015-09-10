@@ -1,3 +1,4 @@
+####Полезные ссылки
 - [C# Unit Test Tutorial](http://www.rhyous.com/programming-development/csharp-unit-test-tutorial/)
 - [Модульное тестирование: 2+2 = 4?](http://rsdn.ru/article/testing/UnitTesting.xml)
 - [Unit Test Your Code](https://msdn.microsoft.com/en-us/library/dd264975.aspx)
@@ -12,3 +13,6 @@
 - [Unit Testing Framework в составе Visual Studio](https://www.techdays.ru/videos/3605.html)
 - [Инструментарий для Unit-тестирования](https://www.techdays.ru/videos/3599.html)
 - [Введение в юнит тестирование](https://www.techdays.ru/videos/2746.html)
+
+####Литература
+- [The Art of Unit Testing: with examples in C# Second Edition Edition. Roy Osherove](http://www.amazon.com/The-Art-Unit-Testing-examples/dp/1617290890/ref=as_sl_pc_ss_til?tag=sffrmw-20&linkCode=w01&linkId=3LMDHNZXBURY3MPG&creativeASIN=1617290890)
