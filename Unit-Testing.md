@@ -1,4 +1,8 @@
 - [Модульное тестирование: 2+2 = 4?](http://rsdn.ru/article/testing/UnitTesting.xml)
+- [Unit Test Your Code](https://msdn.microsoft.com/en-us/library/dd264975.aspx)
+- [Unit-тестирование в аутсорсинге](http://merle-amber.blogspot.com.by/2008/09/unit.html)
+- [Блог Александра Кондуфорова. Введение в mock-объекты. Классификация](http://merle-amber.blogspot.com.by/2008/09/mock.html)
+- [Test-driven development](https://en.wikipedia.org/wiki/Test-driven_development)
 - [Введение в Unit-тестирование](https://www.techdays.ru/videos/3597.html)
 - [Unit Testing Framework в составе Visual Studio](https://www.techdays.ru/videos/3605.html)
 - [Инструментарий для Unit-тестирования](https://www.techdays.ru/videos/3599.html)
