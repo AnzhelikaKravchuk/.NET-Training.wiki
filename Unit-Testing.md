@@ -14,6 +14,7 @@
 - [Инструментарий для Unit-тестирования](https://www.techdays.ru/videos/3599.html)
 - [Введение в юнит тестирование](https://www.techdays.ru/videos/2746.html)
 - [NUnit](http://www.nunit.org/)
+- [Параметризованные юнит тесты](http://sergeyteplyakov.blogspot.com.by/2012/08/blog-post_28.html)
 - [Rhino Mocks](http://www.hibernatingrhinos.com/oss/rhino-mocks)
 - [Rhino Mocks Fundamentals.Pluralsight course teaches you how to use Rhino Mocks to improve your unit tests.](http://www.pluralsight.com/courses/rhinomock-fundamentals)
 
