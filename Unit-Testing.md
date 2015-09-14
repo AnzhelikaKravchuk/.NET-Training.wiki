@@ -17,6 +17,11 @@
 - [Параметризованные юнит тесты](http://sergeyteplyakov.blogspot.com.by/2012/08/blog-post_28.html)
 - [Rhino Mocks](http://www.hibernatingrhinos.com/oss/rhino-mocks)
 - [Rhino Mocks Fundamentals.Pluralsight course teaches you how to use Rhino Mocks to improve your unit tests.](http://www.pluralsight.com/courses/rhinomock-fundamentals)
+- [Автоматизированное тестирование веб-приложения (MS Unit Testing Framework + Selenium WebDriver C#). Часть 1: Введение](http://habrahabr.ru/post/178321/)
+- [Автоматизированное тестирование веб-приложения (MS Unit Testing Framework + Selenium WebDriver C#). Часть 2.1: Selenium API wrapper — Browser](http://habrahabr.ru/post/180047/)
+- [Автоматизированное тестирование веб-приложения (MS Unit Testing Framework + Selenium WebDriver C#). Часть 2.2: Selenium API wrapper — WebElement](http://habrahabr.ru/post/180357/)
+- [Автоматизированное тестирование веб-приложения (MS Unit Testing Framework + Selenium WebDriver C#). Часть 3: WebPages — описываем страницы](http://habrahabr.ru/post/180705/)
+- [Автоматизированное тестирование веб-приложения (MS Unit Testing Framework + Selenium WebDriver C#). Часть 4: Наконец-то пишем тесты](http://habrahabr.ru/post/181558/)
 
 ####Литература
 - [The Art of Unit Testing: with examples in C# Second Edition Edition. Roy Osherove](http://www.amazon.com/The-Art-Unit-Testing-examples/dp/1617290890/ref=as_sl_pc_ss_til?tag=sffrmw-20&linkCode=w01&linkId=3LMDHNZXBURY3MPG&creativeASIN=1617290890). [***downloads***](https://drive.google.com/drive/folders/0B7WmjuqYed3AZzhqSHVGMEVqX3M)
