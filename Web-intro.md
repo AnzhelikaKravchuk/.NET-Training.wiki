@@ -1,1 +1,1 @@
-- (http://www.intuit.ru/studies/courses/3523/765/lecture/27641)
+- [Введение в Web. Ключевые понятия, эволюция и гиппертекст, URI и URL](http://www.intuit.ru/studies/courses/3523/765/lecture/27641)
