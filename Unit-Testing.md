@@ -6,7 +6,7 @@
 - [Блог Александра Кондуфорова. Введение в mock-объекты. Классификация](http://merle-amber.blogspot.com.by/2008/09/mock.html)
 - [Пошаговое руководство. Создание и запуск модульных тестов для управляемого кода](https://msdn.microsoft.com/ru-ru/library/ms182532(v=vs.120).aspx)
 - [Юнит-тестирование для чайников](http://habrahabr.ru/post/169381/)
-- [Unit тесты на практике / Хабрахабр]()
+- [Unit тесты на практике / Хабрахабр](http://habrahabr.ru/post/191986/)
 - [Test-driven development](https://en.wikipedia.org/wiki/Test-driven_development)
 - [Введение в Unit-тестирование](https://www.techdays.ru/videos/3597.html)
 - [Unit Testing Framework в составе Visual Studio](https://www.techdays.ru/videos/3605.html)
