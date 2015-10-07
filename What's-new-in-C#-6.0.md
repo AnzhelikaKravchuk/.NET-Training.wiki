@@ -1,0 +1,1 @@
+- [Что нового в C# 6.0?](https://www.youtube.com/watch?v=oD4vxuPYpPk)
