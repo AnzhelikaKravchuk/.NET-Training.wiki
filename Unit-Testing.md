@@ -15,6 +15,7 @@
 - [NUnit](http://www.nunit.org/)
 - [Параметризованные юнит тесты](http://sergeyteplyakov.blogspot.com.by/2012/08/blog-post_28.html)
 - [Rhino Mocks](http://www.hibernatingrhinos.com/oss/rhino-mocks)
+- [Моки и стабы](http://habrahabr.ru/post/134836/)
 - [Rhino Mocks Fundamentals.Pluralsight course teaches you how to use Rhino Mocks to improve your unit tests.](http://www.pluralsight.com/courses/rhinomock-fundamentals)
 - [Автоматизированное тестирование веб-приложения (MS Unit Testing Framework + Selenium WebDriver C#). Часть 1: Введение](http://habrahabr.ru/post/178321/)
 - [Автоматизированное тестирование веб-приложения (MS Unit Testing Framework + Selenium WebDriver C#). Часть 2.1: Selenium API wrapper — Browser](http://habrahabr.ru/post/180047/)
