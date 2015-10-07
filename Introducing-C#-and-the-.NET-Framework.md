@@ -15,6 +15,7 @@
 - [Немного о сборках](https://rsdn.ru/article/dotnet/assembly2.xml)
 - [CLR. Common Language Runtime](https://rsdn.ru/article/dotnet/clr.xml)
 - [Метаданные в среде .Net](http://rsdn.ru/article/dotnet/refl.xml)
+- [Что такое CLR – Часть 1](http://kavayii.blogspot.com.by/2010/08/clr.html)
 
 ### Задачи
 1. Cоздать многофайловую сборку
