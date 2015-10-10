@@ -15,6 +15,7 @@
 - [Немного о сборках](https://rsdn.ru/article/dotnet/assembly2.xml)
 - [CLR. Common Language Runtime](https://rsdn.ru/article/dotnet/clr.xml)
 - [Метаданные в среде .Net](http://rsdn.ru/article/dotnet/refl.xml)
+- [Платформа .NET](http://kavayii.blogspot.com.by/2010/08/net-1.html)
 - [Что такое CLR – Часть 1](http://kavayii.blogspot.com.by/2010/08/clr.html)
 - [Что такое CLR – Часть 2](http://kavayii.blogspot.com.by/2010/08/clr-2.html)
 
