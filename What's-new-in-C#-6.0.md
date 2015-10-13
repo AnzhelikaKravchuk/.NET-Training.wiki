@@ -1,1 +1,2 @@
 - [Что нового в C# 6.0?](https://www.youtube.com/watch?v=oD4vxuPYpPk)
+- [New Language Features in C# 6](https://github.com/dotnet/roslyn/wiki/New-Language-Features-in-C%23-6)
