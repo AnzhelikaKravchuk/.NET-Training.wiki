@@ -1,12 +1,12 @@
 ####Полезные ссылки
 - [C# Unit Test Tutorial](http://www.rhyous.com/programming-development/csharp-unit-test-tutorial/)
-- [Модульное тестирование: 2+2 = 4?](http://rsdn.ru/article/testing/UnitTesting.xml)
 - [Unit Test Your Code](https://msdn.microsoft.com/en-us/library/dd264975.aspx)
 - [Unit-тестирование в аутсорсинге](http://merle-amber.blogspot.com.by/2008/09/unit.html)
 - [Блог Александра Кондуфорова. Введение в mock-объекты. Классификация](http://merle-amber.blogspot.com.by/2008/09/mock.html)
 - [Пошаговое руководство. Создание и запуск модульных тестов для управляемого кода](https://msdn.microsoft.com/ru-ru/library/ms182532(v=vs.120).aspx)
 - [Юнит-тестирование для чайников](http://habrahabr.ru/post/169381/)
 - [Unit тесты на практике / Хабрахабр](http://habrahabr.ru/post/191986/)
+- [Модульное тестирование: 2+2 = 4?](http://rsdn.ru/article/testing/UnitTesting.xml)
 - [Test-driven development](https://en.wikipedia.org/wiki/Test-driven_development)
 - [Введение в Unit-тестирование](https://www.techdays.ru/videos/3597.html)
 - [Unit Testing Framework в составе Visual Studio](https://www.techdays.ru/videos/3605.html)
