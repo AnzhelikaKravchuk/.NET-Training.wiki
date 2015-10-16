@@ -4,10 +4,10 @@
 
 ### Задачи
  
-- Дан класс **Customer**, у которого есть строковые свойства **Name**, **ContactPhone** и свойство **Revenue** типа decimal. Реализовать для объектов данного класса возможность строкового представления различного вида. Например, для объекта со значениями **Name = "Jeffrey Richter"**, **Revenue = 1000000**, **ContactPhone = "+1 (425) 555-0100"**, могут быть следующие варианты: 
-Customer record:      Jeffrey Richter, ,000,000.00, +1 (425) 555-0100   
+- Дан класс **Customer**, у которого есть строковые свойства **Name**, **ContactPhone** и свойство **Revenue** типа decimal. Реализовать для объектов данного класса возможность строкового представления различного вида. Например, для объекта со значениями **Name = "Jeffrey Richter"**, **Revenue = 1 000 000**, **ContactPhone = "+1 (425) 555-0100"**, могут быть следующие варианты: 
+Customer record:      Jeffrey Richter, 1 000 000.00, +1 (425) 555-0100   
 Customer record: +1 (425) 555-0100    
-Customer record:      Jeffrey Richter, ,000,000.00   
+Customer record:      Jeffrey Richter, 1000 000.00   
 Customer record: Jeffrey Richter   
-Customer record: 1000000   
+Customer record: 1 000 000.   
   
