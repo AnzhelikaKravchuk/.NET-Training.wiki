@@ -1,0 +1,1 @@
+- [Руководство по разработке библиотек классов](https://msdn.microsoft.com/ru-ru/library/vstudio/ms229042(v=vs.100).aspx)
