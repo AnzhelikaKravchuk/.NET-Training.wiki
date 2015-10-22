@@ -15,3 +15,4 @@
 15. [ASP.NET MVC](http://www.asp.net/mvc/)
 16. [Smarly.net](http://smarly.net/) 
 17. [METANIT.COM: Сайт о программировании, про создание сайтов и IT-технологии](http://metanit.com/)
+18. [Подготовка к сертификационному экзамену Microsoft 70-483 «Programming in C#»](http://habrahabr.ru/post/245067/)
