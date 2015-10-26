@@ -1,2 +1,4 @@
 - [GC в .NET](http://rsdn.ru/article/dotnet/GC.xml)
 - [Автоматическое управление памятью в .NET](https://rsdn.ru/article/dotnet/GCnet.xml)
+- [Обратная сторона луны](http://habrahabr.ru/post/149584/)
+- [DEV Labs 2014. Сборка мусора в .NET.](https://www.youtube.com/watch?v=LH6p7RiNpNc)
