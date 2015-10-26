@@ -1,5 +1,6 @@
 - [GC в .NET](http://rsdn.ru/article/dotnet/GC.xml)
 - [Автоматическое управление памятью в .NET](https://rsdn.ru/article/dotnet/GCnet.xml)
+- [Основы сборки мусора](https://msdn.microsoft.com/ru-ru/library/ee787088(v=vs.110).aspx)
 - [Обратная сторона луны](http://habrahabr.ru/post/149584/)
 - [DEV Labs 2014. Сборка мусора в .NET.](https://www.youtube.com/watch?v=LH6p7RiNpNc)
 - [О сборке мусора и достижимости объектов](http://sergeyteplyakov.blogspot.com.by/2013/08/blog-post_27.html)
