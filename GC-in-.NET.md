@@ -4,4 +4,5 @@
 - [DEV Labs 2014. Сборка мусора в .NET.](https://www.youtube.com/watch?v=LH6p7RiNpNc)
 - [О сборке мусора и достижимости объектов](http://sergeyteplyakov.blogspot.com.by/2013/08/blog-post_27.html)
 - [Немного о сборке мусора и поколениях](http://sergeyteplyakov.blogspot.com.by/2012/10/blog-post.html)
+- [Dispose pattern](http://habrahabr.ru/post/129283/)
 - [Modern Garbage Collection in Theory and Practice](http://blogs.microsoft.co.il/sasha/2013/11/05/modern-garbage-collection-in-theory-and-practice/)
