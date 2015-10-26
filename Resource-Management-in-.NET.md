@@ -8,6 +8,7 @@
 - [Programming Stuff. Источники о сборке мусора в .NET](http://sergeyteplyakov.blogspot.com.by/2012/10/net.html)
 - [Maoni’s Weblog – CLR Garbage Collector.](http://blogs.msdn.com/b/maoni/)
 - [All Your Base Are Belong To Us. Sasha Goldstein Blog](http://blogs.microsoft.co.il/sasha/)  
+- [CriticalFinalizerObject - класс](https://msdn.microsoft.com/ru-ru/library/system.runtime.constrainedexecution.criticalfinalizerobject(v=vs.110).aspx)
 
 ####Видео
 - [Pluralsight - .NET Internals and Advanced Debugging Techniques by Mario Heward. Курс по одноименной книге Марио Хеварда.]
