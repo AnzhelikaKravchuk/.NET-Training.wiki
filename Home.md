@@ -1,4 +1,5 @@
 Welcome to the .NET-Training wiki!
 * Lecture 1. 
-1. The CLR’s Execution Model. Compiling Source Code into Managed Modules. Combining Managed Modules into Assemblies. Loading the Common Language Runtime. Executing Your Assembly’s Code. FCL/BCL. CTS. CLS.
-2. Building, Packaging, Deploying, and Administering Applications and Types 
+ - The CLR’s Execution Model: Compiling Source Code into Managed Modules. Combining Managed Modules into Assemblies. Loading the Common Language Runtime. Executing Your Assembly’s Code. FCL/BCL. CTS. CLS.
+ - Building, Packaging, Deploying, and Administering Applications and Types: .NET Framework Deployment Goals. Building Types into a Module. A Brief Look at Metadata.Combining Modules to Form an Assembly. AssemblyVersionResourceInformation. Simple Application Deployment (Privately Deployed Assemblies).
+ - Shared Assemblies and Strongly Named Assemblies:Two Kinds of Assemblies, Two Kinds of Deployment. Giving an Assembly a Strong Name. The Global Assembly Cache. Building an Assembly That References a Strongly Named Assembly. Strongly Named Assemblies Are Tamper-Resistant. Delayed Signing.
