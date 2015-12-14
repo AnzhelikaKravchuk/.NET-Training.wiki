@@ -1,6 +1,1 @@
 Welcome to the .NET-Training wiki!
-* Lecture 1. 
-- Introducing the .NET Platform. The Common Language Infrastructure. The Multilanguage Aspect of .NET. Introducing .NET Assemblies. The Common Type System Explained: Primitive Types. Classes, Structures, and Enumerations. Interfaces. Delegates. Members.The Role of the Common Language Specification . Executing Managed Code. Diving into the Common Language Runtime
- - The CLR’s Execution Model: Compiling Source Code into Managed Modules. Combining Managed Modules into Assemblies. Loading the Common Language Runtime. Executing Your Assembly’s Code. FCL/BCL. CTS. CLS.
- - Building, Packaging, Deploying, and Administering Applications and Types: .NET Framework Deployment Goals. Building Types into a Module. A Brief Look at Metadata.Combining Modules to Form an Assembly. AssemblyVersionResourceInformation. Simple Application Deployment (Privately Deployed Assemblies).
- - Shared Assemblies and Strongly Named Assemblies:Two Kinds of Assemblies, Two Kinds of Deployment. Giving an Assembly a Strong Name. The Global Assembly Cache. Building an Assembly That References a Strongly Named Assembly. Strongly Named Assemblies Are Tamper-Resistant. Delayed Signing.
