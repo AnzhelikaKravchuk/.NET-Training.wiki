@@ -22,6 +22,7 @@
 - [Автоматизированное тестирование веб-приложения (MS Unit Testing Framework + Selenium WebDriver C#). Часть 2.2: Selenium API wrapper — WebElement](http://habrahabr.ru/post/180357/)
 - [Автоматизированное тестирование веб-приложения (MS Unit Testing Framework + Selenium WebDriver C#). Часть 3: WebPages — описываем страницы](http://habrahabr.ru/post/180705/)
 - [Автоматизированное тестирование веб-приложения (MS Unit Testing Framework + Selenium WebDriver C#). Часть 4: Наконец-то пишем тесты](http://habrahabr.ru/post/181558/)
+- [FakeItEasy](https://github.com/FakeItEasy/FakeItEasy)
 
 ####Литература
 - [The Art of Unit Testing: with examples in C# Second Edition Edition. Roy Osherove](http://www.amazon.com/The-Art-Unit-Testing-examples/dp/1617290890/ref=as_sl_pc_ss_til?tag=sffrmw-20&linkCode=w01&linkId=3LMDHNZXBURY3MPG&creativeASIN=1617290890). [***downloads***](https://drive.google.com/drive/folders/0B7WmjuqYed3AZzhqSHVGMEVqX3M)
