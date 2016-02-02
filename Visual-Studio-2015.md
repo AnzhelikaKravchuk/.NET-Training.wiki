@@ -1,2 +1,1 @@
-**Visual Studio 2015**
-- Возможности Visual Studio 2015
+- [Возможности Visual Studio 2015](https://www.visualstudio.com/ru-ru/news/vs2015-vs.aspx)
