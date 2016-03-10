@@ -12,6 +12,7 @@
 - [Unit Testing Framework в составе Visual Studio](https://www.techdays.ru/videos/3605.html)
 - [Инструментарий для Unit-тестирования](https://www.techdays.ru/videos/3599.html)
 - [Введение в юнит тестирование](https://www.techdays.ru/videos/2746.html)
+- [Test-Driven Development — телега или лошадь?](https://habrahabr.ru/post/206828/)
 - [NUnit](http://www.nunit.org/)
 - [Параметризованные юнит тесты](http://sergeyteplyakov.blogspot.com.by/2012/08/blog-post_28.html)
 - [Rhino Mocks](http://www.hibernatingrhinos.com/oss/rhino-mocks)
