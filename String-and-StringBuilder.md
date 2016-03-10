@@ -10,6 +10,7 @@
 - [StringBuilder прошлое и настоящее](http://habrahabr.ru/post/172689/)
 - [Кэширование объектов StringBuilder](http://sergeyteplyakov.blogspot.com/2015/04/cache-for-stringbuilder-objects.html)
 - [A Regular Expression Editor and Tester **Expresso**](http://www.ultrapico.com/Index.htm)
+- [Когда this == null: невыдуманная история из мира CLR](https://habrahabr.ru/company/enterra/blog/252249/)
 
 ### Задачи
 1. Дан массив строк. Упорядочить строки
