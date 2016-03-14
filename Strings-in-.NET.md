@@ -1,5 +1,4 @@
 ### Материалы
-
 - [Строки (Руководство по программированию на C#)](https://msdn.microsoft.com/ru-ru/library/ms228362.aspx)
 - [Особенности строк в .NET](https://habrahabr.ru/post/172627/)
 ### Задачи
