@@ -1,3 +1,3 @@
 - [ValueType Class](https://msdn.microsoft.com/en-us/library/system.valuetype.aspx)
-- [http://habrahabr.ru/post/221861/](http://habrahabr.ru/post/221861/)
+- [Детали реализации стека — часть первая](http://habrahabr.ru/post/221861/)
 - [Детали реализации стека — часть вторая](http://habrahabr.ru/post/221915/)
