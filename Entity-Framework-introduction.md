@@ -3,3 +3,5 @@
 - [Entity Framework Tutorials](http://www.entityframeworktutorial.net/)
 - [Руководство по Entity Framework](http://metanit.com/sharp/entityframework/index.php)
 - [Data Access: ООП и Repository](http://valentin.inteliour.com/data-access-oop-and-repository/)
+- [Data Access: предлагаемое решение (ч. 1)](http://valentin.inteliour.com/data-access-proposed-solution-1/)
+- [Data Access: предлагаемое решение (ч. 2)](http://valentin.inteliour.com/data-access-proposed-solution-2/)
