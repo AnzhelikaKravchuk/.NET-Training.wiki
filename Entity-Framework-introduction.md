@@ -2,3 +2,4 @@
 - [Entity Framework Tutorials (video)](https://drive.google.com/drive/folders/0B7WmjuqYed3AclA4UDF3ZENROG8)
 - [Entity Framework Tutorials](http://www.entityframeworktutorial.net/)
 - [Руководство по Entity Framework](http://metanit.com/sharp/entityframework/index.php)
+- [Data Access: ООП и Repository](http://valentin.inteliour.com/data-access-oop-and-repository/)
