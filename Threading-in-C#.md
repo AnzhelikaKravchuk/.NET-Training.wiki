@@ -10,6 +10,8 @@
 - [ALEXEY LOSEV blog Часть 5. События синхронизации](http://losev-al.blogspot.com/2012/05/5.html)
 - [Барьеры памяти и неблокирующая синхронизация в .NET](http://habrahabr.ru/post/130318/)
 - [Asynchronous Programming with Async and Await](http://msdn.microsoft.com/en-us/library/vstudio/hh191443.aspx)
+- [Асинхронность в C# 5. Часть 1](http://blogs.msdn.com/b/ruericlippert/archive/2010/12/13/asynchrony-in-c-5-part-one.aspx)
+- [H Основы многопоточности в .NET Framework](https://sohabr.net/habr/post/260745/)
 
 
 
