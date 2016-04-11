@@ -8,9 +8,8 @@
 - [ALEXEY LOSEV blog Часть 3. Гонки и тупики](http://losev-al.blogspot.com/2012/05/3.html)
 - [ALEXEY LOSEV blog Часть 4. Способы синхронизации потоков в .Net](http://losev-al.blogspot.com/2012/05/4-net.html)
 - [ALEXEY LOSEV blog Часть 5. События синхронизации](http://losev-al.blogspot.com/2012/05/5.html)
-- [](http://habrahabr.ru/post/130318/)
-- [](http://msdn.microsoft.com/en-us/library/vstudio/hh191443.aspx)
-- [](http://www.intuit.ru/studies/courses/4807/1055/lecture/10410)
+- [Барьеры памяти и неблокирующая синхронизация в .NET](http://habrahabr.ru/post/130318/)
+- [Asynchronous Programming with Async and Await](http://msdn.microsoft.com/en-us/library/vstudio/hh191443.aspx)
 
 
 
