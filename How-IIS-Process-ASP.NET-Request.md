@@ -3,3 +3,5 @@
 - [Beginner’s Guide: How IIS Process ASP.NET Request](https://abhijitjana.net/2010/03/14/beginner%E2%80%99s-guide-how-iis-process-asp-net-request/)
 - [Обработка запросов в ASP.NET](http://sonyks2007.blogspot.com.by/2015/11/aspnet.html)
 - [Обработка запросов в ASP.NET MVC](https://geektimes.ru/post/62694/)
+- [Reference Source. .NET Framework 4.6.1. System.Web](http://referencesource.microsoft.com/#System.Web/HttpApplication.cs,46c4f0aa7cd268fe)
+- [ASP-NET-MVC/aspnetwebstack](https://github.com/ASP-NET-MVC/aspnetwebstack)
