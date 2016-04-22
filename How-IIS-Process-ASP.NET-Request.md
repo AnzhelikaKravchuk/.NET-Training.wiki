@@ -1,0 +1,5 @@
+- [Основы архитектуры IIS, или запросопровод для ASP.NET](https://habrahabr.ru/post/189086/)
+- [ВНУТРЕННЕЕ УСТРОЙСТВО ASP.NET: АРХИТЕКТУРА ЗАПРОСА](http://www.cyberguru.ru/microsoft-net/asp-net/aspnet-request-architecture.html)
+- [Beginner’s Guide: How IIS Process ASP.NET Request](https://abhijitjana.net/2010/03/14/beginner%E2%80%99s-guide-how-iis-process-asp-net-request/)
+- [Обработка запросов в ASP.NET](http://sonyks2007.blogspot.com.by/2015/11/aspnet.html)
+- [Обработка запросов в ASP.NET MVC](https://geektimes.ru/post/62694/)
