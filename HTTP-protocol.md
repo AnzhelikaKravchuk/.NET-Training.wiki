@@ -3,3 +3,4 @@
 - [Категория: Протокол HTTP](http://gavnokod.com/category/www/protokol-http/)
 - [Hypertext Transfer Protocol -- HTTP/1.1](https://www.w3.org/Protocols/rfc2616/rfc2616.html)
 - [Разработка → Простым языком об HTTP](https://habrahabr.ru/post/215117/)
+- [IP, TCP, and HTTP](https://www.objc.io/issues/10-syncing-data/ip-tcp-http/)
