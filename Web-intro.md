@@ -1,1 +1,1 @@
-- [Введение в Web. Ключевые понятия, эволюция и гиппертекст, URI и URL](http://www.intuit.ru/studies/courses/3523/765/lecture/27641)
+- [Что на самом деле происходит, когда пользователь вбивает в браузер адрес google.com](https://habrahabr.ru/company/htmlacademy/blog/254825/)
