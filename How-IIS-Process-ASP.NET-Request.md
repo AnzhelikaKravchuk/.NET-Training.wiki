@@ -8,3 +8,4 @@
 - [ASP-NET-MVC/aspnetwebstack](https://github.com/ASP-NET-MVC/aspnetwebstack)
 - [Microsoft/referencesource/System.Web/Routing/](https://github.com/Microsoft/referencesource/tree/master/System.Web/Routing)
 - [Microsoft Reference Source](http://referencesource.microsoft.com/#System.Web/Routing/UrlRoutingModule.cs)
+- [Разработка → ASP.NET 5 Middleware или куда же пропал мой HTTP модуль?](https://habrahabr.ru/post/255463/)
