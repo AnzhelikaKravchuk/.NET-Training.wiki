@@ -1,3 +1,4 @@
 - [Что нового в C# 6.0?](https://www.youtube.com/watch?v=oD4vxuPYpPk)
 - [New Language Features in C# 6](https://github.com/dotnet/roslyn/wiki/New-Language-Features-in-C%23-6)
 - [C# : How C# 6.0 Simplifies, Clarifies and Condenses Your Code] (https://msdn.microsoft.com/en-us/magazine/dn879355.aspx)
+- [.NET Foundation](https://github.com/dotnet)
