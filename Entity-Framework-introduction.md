@@ -5,3 +5,4 @@
 - [Data Access: ООП и Repository](http://valentin.inteliour.com/data-access-oop-and-repository/)
 - [Data Access: предлагаемое решение (ч. 1)](http://valentin.inteliour.com/data-access-proposed-solution-1/)
 - [Data Access: предлагаемое решение (ч. 2)](http://valentin.inteliour.com/data-access-proposed-solution-2/)
+- [Repository Pattern. A data persistence abstraction](http://deviq.com/repository-pattern/)
