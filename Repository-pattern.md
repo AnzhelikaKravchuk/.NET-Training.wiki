@@ -1,0 +1,1 @@
+- [Repository pattern, done right](http://blog.gauffin.org/2013/01/repository-pattern-done-right/)
