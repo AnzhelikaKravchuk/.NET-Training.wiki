@@ -1,1 +1,2 @@
 - [Repository pattern, done right](http://blog.gauffin.org/2013/01/repository-pattern-done-right/)
+- [Generic Repository and Unit of Work Pattern, Entity Framework, Unit Testing, Autofac IoC Container and ASP.NET MVC [Part 4]](http://techbrij.com/generic-repository-unit-testing-ioc-di-asp-net-mvc)
