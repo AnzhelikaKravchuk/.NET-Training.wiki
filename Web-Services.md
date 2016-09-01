@@ -1,3 +1,4 @@
 - [REST vs SOAP. Часть 1. Почувствуйте разницу](https://habrahabr.ru/post/131343/)
 - [REST vs SOAP. Часть 2. Как проще и эффективнее организовать общение платформ?](https://habrahabr.ru/post/134303/)
 - [XML Web Services](http://www.w3schools.com/xml/xml_services.asp)
+- [Типы HTTP-запросов и философия REST](https://habrahabr.ru/post/50147/)
