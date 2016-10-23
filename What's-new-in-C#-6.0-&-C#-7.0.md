@@ -4,3 +4,4 @@
 - [.NET Foundation](https://github.com/dotnet)
 - [Getting Started with C#](https://github.com/dotnet/training-tutorials/blob/master/content/csharp/getting-started/README.md)
 - [What’s New in C# 7.0](https://blogs.msdn.microsoft.com/dotnet/2016/08/24/whats-new-in-csharp-7-0/)
+- [Разработка → Новшества C# 7](https://habrahabr.ru/post/280978/)
